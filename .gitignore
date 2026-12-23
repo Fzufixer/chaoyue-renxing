@@ -1,0 +1,5 @@
+assets/book.pdf
+references/book.json
+references/book.tmp
+__pycache__/
+*.pyc
