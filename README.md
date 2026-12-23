@@ -20,15 +20,15 @@
 
 ## 快速开始
 
-1. 在 [Releases](https://github.com/Fzufixer/chaoyue-renxing/releases/latest) 下载 `chaoyue-renxing-v1.0.0.zip` 并解压。
+1. 在 [Releases](https://github.com/Fzufixer/chaoyue-renxing/releases/latest) 下载 `chaoyue-renxing-v1.0.1.zip` 并解压。
 2. 将解压后的 `chaoyue-renxing` 文件夹导入支持 Agent Skills 的客户端，或通过 Python 3.8+ 在终端运行。
-3. 观点笔记与目录可直接使用。原文功能需要自行准备对应重排版的合法 PDF，并安装 Poppler（确保 `pdftotext` 在 PATH 中），然后运行：
+3. **完整版 Release 已附原书 PDF 和全文索引，解压即可使用全部功能，无需额外下载、安装 Poppler 或调用 API。** 若仅克隆源码、需要重建索引，可安装 Poppler（确保 `pdftotext` 在 PATH 中）并运行：
 
 ```bash
 python scripts/import_book.py "/path/to/your/book.pdf"
 ```
 
-导入会验证版本并本地生成全文索引，不需要 API、联网或上传文档。公开包不含原书 PDF 与全文索引；其他版本页码可能不同，导入时会明确拒绝不匹配的文件。
+导入会验证版本并本地生成全文索引，不需要 API、联网或上传文档。其他版本页码可能不同，导入时会明确拒绝不匹配的文件。
 
 ### 可以直接向 AI 提问
 
@@ -50,7 +50,7 @@ python scripts/book.py page 218-220
 
 ## 来源与边界
 
-书籍为李大霄、贾肖明著《超越人性——穿越牛熊的投资智慧》，经济日报出版社，2010 年，ISBN 978-7-80257-110-5。项目为非官方研读辅助工具，书籍权利归原权利人；请通过合法渠道获取书籍。笔记是学习归纳，不代表原文或投资建议。
+书籍为李大霄、贾肖明著《超越人性——穿越牛熊的投资智慧》，经济日报出版社，2010 年，ISBN 978-7-80257-110-5。项目为非官方研读辅助工具，书籍权利归原权利人；原书版权保留，发布者已确认该版本可随 Skill 公开分发；仓库不声明对原书的权利或其他再传播许可。笔记是学习归纳，不代表原文或投资建议。
 
 ## 支持项目
 

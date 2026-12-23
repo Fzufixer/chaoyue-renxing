@@ -3,7 +3,7 @@ name: chaoyue-renxing
 description: 检索李大霄、贾肖明《超越人性——穿越牛熊的投资智慧》重排版。用于本书的核心观点蒸馏、按主题找金句、核对原话及出处、按页码或篇名阅读、对比牛熊阶段的判断。
 ---
 
-在本目录执行 Python 3.8+ 脚本，离线工作。观点笔记和目录无需原书即可使用；首次使用原文功能时，让用户提供对应重排版的合法本地 PDF，并在安装 Poppler 后运行 `python scripts/import_book.py <PDF路径>`。原书及全文索引只保存在本地，不随公开版本分发。根据用户问题选择入口。
+在本目录执行 Python 3.8+ 脚本，离线工作。完整版 Release 自带原书 PDF 和索引，直接使用即可；若源码目录中缺少索引，安装 Poppler 后运行 `python scripts/import_book.py <PDF路径>` 重建。根据用户问题选择入口。
 
 - 总结或对比观点，读 references/ideas.md 或执行 python scripts/book.py ideas 现金。先给结论，再解释当时的条件、书中的证据和判断边界。主题未命中时用相关短词检索全文。
 - 找金句用 python scripts/book.py quotes 止损，省略关键词可列出全部精选。核实任意语句用 python scripts/book.py search "保持清醒"。忽略空白、大小写与全半角，支持跨页。加 -n 0 看全部。没有精确命中时拆成短词，明确区分近似表述与原句。
